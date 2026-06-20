@@ -2,7 +2,7 @@
 
 A fan-made mod that adds **Basti** from *Girls' Frontline* as a standalone NPC companion in *S.T.A.L.K.E.R. GAMMA*.
 
-She spawns at the UNISG Sawmill in Darkscape, is recruitable as a companion, and has some custom voice lines, dialog, and combat barks.
+She spawns at the renegade spawn in Meadow, is recruitable as a companion, and has some custom voice lines, dialog, and combat barks.
 
 ---
 
@@ -11,7 +11,7 @@ She spawns at the UNISG Sawmill in Darkscape, is recruitable as a companion, and
 - Invulnerable companion NPC with recruit/dismiss dialog
 - Japanese voice lines
 - Integrated with the GAMMA companion system
-- Spawns automatically on a new game or existing save at the UNISG Sawmill in Darkscape
+- Spawns automatically on a new game or existing save at the renegade spawn in Meadow
 - Returns to base after dismissal
 
 ---
@@ -37,7 +37,7 @@ She spawns at the UNISG Sawmill in Darkscape, is recruitable as a companion, and
 
 ## In-Game
 
-She spawns at the UNISG Sawmill in Darkscape.
+She spawns at the renegade spawn in Meadow
 Can be recruited through dialog, and she *should* be invulnerable.
 
 ---
